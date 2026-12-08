@@ -23,7 +23,7 @@
     <link rel="canonical" href="http://localhost:4000/workshop/datatransfer.html">
 
     <!-- RSS -->
-    <link rel="alternate" type="application/atom+xml" title="NC State RC-SIT" href="http://localhost:4000/feed.xml"/>
+    <link rel="alternate" type="application/atom+xml" title="Fosso Tande Hub" href="http://localhost:4000/feed.xml"/>
     
     
 
@@ -39,7 +39,7 @@
 
     <!-- seo tags -->
     <!-- Begin Jekyll SEO tag v2.8.0 -->
-<title>Persistent Data Transfer over the Science DMZ | NC State RC-SIT</title>
+<title>Persistent Data Transfer over the Science DMZ | Fosso Tande Hub</title>
 <meta name="generator" content="Jekyll v4.3.4" />
 <meta property="og:title" content="Persistent Data Transfer over the Science DMZ" />
 <meta property="og:locale" content="en_US" />
@@ -47,7 +47,7 @@
 <meta property="og:description" content="Introduction The Science DMZ as defined by ESnet is a portion of the network, built at or near the campus or laboratory’s local network perimeter that is designed such that the equipment, configuration, and security policies are optimized for high-performance scientific applications rather than for general-purpose business systems or “enterprise” computing. Data is the object that connect scientists and instruments within the Science DMZ. The design and set up of the Science DMZ, limits the number of applications that exposes the network to the rest of the world. to this effect, Globus is the application most in use. Why Use Globus? Why Use the Globus Platform? Globus provides scalable, secure solutions to the research community: It enables login using linked external identities; Globus federates identities from over 150 identity providers including InCommon, Google, XSEDE and Internet2. It allows for the transfer of large datasets fast, securely, and reliably. Improves collaboration among users using Globus-based access control to simplify data sharing within and beyond institutional boundaries. New Globus application services can be set up and running in minutes. Enable secure, scalable search using custom metadata. It eliminates time wasted managing user identities and ACLs for sharing data with external users. Use open RESTful APIs, with fine grained authorization. Leverage the growing number of Globus endpoints at hundreds of institutions worldwide. The Globus platform is built on widely adopted industry standards such as OAuth and OpenID Connect for authentication/authorization, and uses trusted protocols such as GridFTP and HTTPS. We are going to explore the use of Globus for data transfer as follow: Globus Setup Retrieve a Distinguished Name (DN) Install Globus Connect Personal Set up Globus Connect Personal Data Transfer with Globus App Using Globus Connect Personal File transfer using Globus Advanced, Data Transfer with Globus Using Globus at the Command Line Access Globus from a Jupyter Notebook Extra Material Automating Data Transfer with Globus Subscribe to the Globus Mailing List Globus Office Hours Globus Platform Services" />
 <link rel="canonical" href="http://localhost:4000/workshop/datatransfer.html" />
 <meta property="og:url" content="http://localhost:4000/workshop/datatransfer.html" />
-<meta property="og:site_name" content="NC State RC-SIT" />
+<meta property="og:site_name" content="Fosso Tande Hub" />
 <meta property="og:type" content="article" />
 <meta property="article:published_time" content="2024-11-26T00:00:00-05:00" />
 <meta name="twitter:card" content="summary" />
@@ -65,14 +65,10 @@
     <!-- Logo and title -->
 	<div class="branding">
         
-		<a href="/">
-			<img alt="logo img" class="avatar" src="/assets/img/mainlogo.png" />
-		</a>
-        
 
 		<h1 class="site-title">
-			<a aria-label="NC State RC-SIT" href="/">
-        NC State RC-SIT
+			<a aria-label="Fosso Tande Hub" href="/">
+        Fosso Tande Hub
       </a>
 		</h1>
 	</div>
@@ -91,6 +87,16 @@
             
             
         
+            
+            
+        
+            
+            <li class="separator"> | </li>
+            <li>
+                <a class="clear" aria-label="About" title="About" href="/%22About%20me%22/">
+                     About 
+                </a>
+            </li>
             
             
         
@@ -316,15 +322,24 @@ for data transfer as follow:</p>
     	
 <table> <tr>
 <td style="vertical-align: middle; text-align: center; border: none;">
-<a href="http://www.ncsu.edu" >
+<!--
+<a href="https://oit.ncsu.edu/" >
 <img src="/assets/img/ncsu-oit-logo.png" width=450 alt="NC State ">
-</a>
+</a> -->
 </td>
 
  
-<td style="vertical-align: middle; text-align: center; border: none;"><a href="https://www.nsf.gov"><img src="/assets/img/rc-sit-logo.png" alt="NSF" width=450></a></td>
+<td style="vertical-align: middle; text-align: center; border: none;">
+<!--
+    <a href="https://ncsu-rc-sit.github.io/"><img src="/assets/img/rc-sit-logo.png" alt="RCSIT" width=450></a>
+-->
+</td>
 
-<td style="vertical-align: middle; text-align: center; border: none;"><a href="https://www.ncat.edu"><img src="/assets/img/psi-logo.png" alt="NC A&amp;T" width=480></a></td>
+<td style="vertical-align: middle; text-align: center; border: none;">
+  <!--
+  <a href="https://cals.ncsu.edu/psi/"><img src="/assets/img/psi-logo1.png" alt="PSI" width=480></a>
+  -->
+</td>
 </tr>
 </table>
             <div class="footer-icons">
