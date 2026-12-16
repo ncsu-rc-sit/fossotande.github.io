@@ -4,9 +4,12 @@ title: Resume
 feature-img: "assets/img/background-color.png"
 date: 14 December 2026
 ---
+
+[**Download Copy of Resume**](/assets/pdf/JFossoTandeResume-2026.pdf)
+
 **JACOB FOSSO TANDE, Ph.D.**
 
-Raleigh, NC  \|  Online Portfolio  \|  [LinkedIn](https://www.linkedin.com/in/jacob-fosso-tande-ph-d-648a5544/)  \|  [Google Scholar](https://scholar.google.com/citations?user=vlL2sgEAAAAJ&hl=en)  \|  [ResearchGate](https://www.researchgate.net/profile/Jacob-Fosso-Tande/research)  \|  [RCD Community of Communities](https://support.access-ci.org/community-persona/4295)
+Raleigh, NC  \|  [Online Portfolio](https://ncsu-rc-sit.github.io/fossotande.github.io/%22aboutme%22/)  \|  [LinkedIn](https://www.linkedin.com/in/jacob-fosso-tande-ph-d-648a5544/)  \|  [Google Scholar](https://scholar.google.com/citations?user=vlL2sgEAAAAJ&hl=en)  \|  [ResearchGate](https://www.researchgate.net/profile/Jacob-Fosso-Tande/research)  \|  [RCD Community of Communities](https://support.access-ci.org/community-persona/4295)
 
 **EXECUTIVE SUMMARY**
 
