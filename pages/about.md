@@ -1,8 +1,8 @@
 --- 
 layout: page
 title : About
-permalink: /"About me"/
-subtitle: "My Biography" 
+permalink: /"aboutme"/
+subtitle: "About me" 
 #feature-img: "assets/img/pexels/computer.jpeg"
 feature-img: "assets/img/background-color.png"
 ---
